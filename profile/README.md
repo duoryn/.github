@@ -27,3 +27,5 @@ The repository includes the native compiler, standard library and tests. Run onl
 - [Language guide](https://github.com/duoryn/duoryn/blob/main/docs/language.md) covers syntax, error handling, permissions and tools for editors and AI assistants.
 - [Memory guide](https://github.com/duoryn/duoryn/blob/main/docs/memory.md) explains snapshots, future reads and retention limits.
 - [Website and playground](https://github.com/duoryn/site) lets you edit and run Duoryn in a browser with a local execution service.
+- [Benchmark sources and results](https://github.com/duoryn/benchmarks) compare Duoryn with C, C++20, Rust and Zig and track changes across Duoryn releases.
+- [Brand assets](https://www.duoryn.com/brand) include the Duoryn icon and logo for light and dark backgrounds.
