@@ -10,22 +10,17 @@ In the [packet example](https://github.com/duoryn/duoryn/blob/main/examples/futu
 
 ## Try it locally
 
-**[OS support](https://github.com/duoryn/duoryn#os-support)** · The current experimental build supports Linux x86-64 with 4 KiB pages.
+[Download Duoryn from GitHub Releases](https://github.com/duoryn/duoryn/releases/tag/v0.4.0) · [Choose a package and verify the checksum](https://www.duoryn.com/get-started#os-support)
 
-```sh
-git clone https://github.com/duoryn/duoryn.git
-cd duoryn
-./duoryn run examples/hello.duo
-./duoryn explain examples/future.duo --memory
-```
+The native compiler runs on Linux x86-64 with 4 KiB pages. The portable edition runs console programs through WebAssembly on Windows x64 and ARM64, macOS Intel and Apple silicon, and Linux ARM64. Portable archives include their own runtime.
 
-The repository includes the native compiler, standard library and tests. Run only trusted programs.
+Extract the entire archive and open a terminal in the extracted folder. On Linux and macOS run `./duoryn run examples/hello.duo`. In Windows PowerShell run `.\duoryn.cmd run examples\hello.duo`. These packages are experimental and unsigned. Run only trusted programs.
 
 ## Explore
 
 - [Duoryn](https://github.com/duoryn/duoryn) contains the compiler, runtime, standard library and examples.
 - [Language guide](https://github.com/duoryn/duoryn/blob/main/docs/language.md) covers syntax, error handling, permissions and tools for editors and AI assistants.
 - [Memory guide](https://github.com/duoryn/duoryn/blob/main/docs/memory.md) explains snapshots, future reads and retention limits.
-- [Website and playground](https://github.com/duoryn/site) lets you edit and run Duoryn in a browser with a local execution service.
+- [Website and playground](https://github.com/duoryn/site) lets you edit and run Duoryn in a browser using WebAssembly.
 - [Benchmark sources and results](https://github.com/duoryn/benchmarks) compare Duoryn with C, C++20, Rust and Zig and track changes across Duoryn releases.
 - [Brand assets](https://www.duoryn.com/brand) include the Duoryn icon and logo for light and dark backgrounds.
