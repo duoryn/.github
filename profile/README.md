@@ -2,25 +2,27 @@
 
 # Duoryn
 
-[Website](https://www.duoryn.com/) · [Docs](https://www.duoryn.com/docs) · [Playground](https://www.duoryn.com/playground) · [Benchmarks](https://www.duoryn.com/benchmarks)
+[Website](https://www.duoryn.com/) · [Get started](https://www.duoryn.com/get-started) · [Docs](https://www.duoryn.com/docs) · [Playground](https://www.duoryn.com/playground) · [Benchmarks](https://www.duoryn.com/benchmarks)
 
-Duoryn is a general-purpose programming language with a self-hosted compiler and native runtime. Its compiler uses the reads that remain in a program to decide which parts of a value must stay in memory.
+Duoryn is a typed programming language for small services and command-line tools on Linux. It compiles in hundredths of a second to one small file without dependencies. There is no garbage collector, and there are no lifetimes in the source. A forgotten case, an ignored failure or a file access that a function does not declare is an error of the compiler.
 
-In the [packet example](https://github.com/duoryn/duoryn/blob/main/examples/future.duo), a function scans 64 MiB and later reads just the first and last bytes. Duoryn preserves the original length and indexes while releasing all but two bytes of payload. A `retains` statement lets you ask the compiler to check that limit after an edit.
+[Duoryn, C, C++, Rust and Zig](https://www.duoryn.com/compare) shows what happens to fifteen typical mistakes in each language, how the five work inside, and when another language is the better choice.
 
-## Try it locally
+## Try it
 
-[Download Duoryn from GitHub Releases](https://github.com/duoryn/duoryn/releases/tag/v0.4.0) · [Choose a package and verify the checksum](https://www.duoryn.com/get-started#os-support)
+[Download Duoryn 0.4.1](https://github.com/duoryn/duoryn/releases/tag/v0.4.1) · [Choose a package and check it](https://www.duoryn.com/get-started#os-support)
 
-The native compiler runs on Linux x86-64 with 4 KiB pages. The portable edition runs console programs through WebAssembly on Windows x64 and ARM64, macOS Intel and Apple silicon, and Linux ARM64. Portable archives include their own runtime.
+The native compiler runs on Linux x86-64, also in WSL and in containers. The portable edition runs console programs on Windows, macOS and Linux ARM64 and brings its own runtime.
 
-Extract the entire archive and open a terminal in the extracted folder. On Linux and macOS run `./duoryn run examples/hello.duo`. In Windows PowerShell run `.\duoryn.cmd run examples\hello.duo`. These packages are experimental and unsigned. Run only trusted programs.
+Extract the whole archive and open a terminal in its folder. On Linux and macOS run `./duoryn run examples/hello.duo`, and in PowerShell `.\duoryn.cmd run examples\hello.duo`.
+
+0.4.1 is an experimental release for internal services, tools and experiments. It is not ready for payments or personal data. [Production readiness](https://github.com/duoryn/duoryn/blob/main/docs/production-readiness.md) says what has been tested. Run only programs that you trust.
 
 ## Explore
 
-- [Duoryn](https://github.com/duoryn/duoryn) contains the compiler, runtime, standard library and examples.
-- [Language guide](https://github.com/duoryn/duoryn/blob/main/docs/language.md) covers syntax, error handling, permissions and tools for editors and AI assistants.
-- [Memory guide](https://github.com/duoryn/duoryn/blob/main/docs/memory.md) explains snapshots, future reads and retention limits.
-- [Website and playground](https://github.com/duoryn/site) lets you edit and run Duoryn in a browser using WebAssembly.
-- [Benchmark sources and results](https://github.com/duoryn/benchmarks) compare Duoryn with C, C++20, Rust and Zig and track changes across Duoryn releases.
-- [Brand assets](https://www.duoryn.com/brand) include the Duoryn icon and logo for light and dark backgrounds.
+- [Duoryn](https://github.com/duoryn/duoryn) has the compiler, the runtime, the standard library and examples.
+- [Duoryn on one page](https://github.com/duoryn/duoryn/blob/main/docs/ai-guide.md) shows the whole language by example, for people in a hurry and for AI assistants.
+- [The language guide](https://github.com/duoryn/duoryn/blob/main/docs/language.md) explains every feature with its rules.
+- [Benchmarks](https://github.com/duoryn/benchmarks) has the programs, the script and the results of the comparison with C, C++, Rust and Zig.
+- [The website](https://github.com/duoryn/site) has the lessons and the playground, which runs Duoryn in the browser.
+- [The brand page](https://www.duoryn.com/brand) has the logo for light and dark backgrounds.
