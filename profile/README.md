@@ -10,13 +10,13 @@ Duoryn is a typed programming language for small services and command-line tools
 
 ## Try it
 
-[Download Duoryn 0.5.0](https://github.com/duoryn/duoryn/releases/tag/v0.5.0) · [Choose a package and check it](https://www.duoryn.com/get-started#os-support)
+[Download the newest Duoryn](https://github.com/duoryn/duoryn/releases) · [Choose a package and check it](https://www.duoryn.com/get-started#os-support)
 
 The native compiler runs on Linux x86-64, also in WSL and in containers. The portable edition runs console programs on Windows, macOS and Linux ARM64 and brings its own runtime.
 
 Extract the whole archive and open a terminal in its folder. On Linux and macOS run `./duoryn run examples/hello.duo`, and in PowerShell `.\duoryn.cmd run examples\hello.duo`.
 
-0.5.0 is an experimental release for internal services, tools and experiments. It is not ready for payments or personal data. [Production readiness](https://github.com/duoryn/duoryn/blob/main/docs/production-readiness.md) says what has been tested. Run only programs that you trust.
+Duoryn is experimental and meant for internal services, tools and experiments. It is not ready for payments or personal data. [Production readiness](https://github.com/duoryn/duoryn/blob/main/docs/production-readiness.md) says what has been tested. Run only programs that you trust.
 
 ## Explore
 
