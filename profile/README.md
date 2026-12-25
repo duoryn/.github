@@ -4,7 +4,7 @@
 
 [Website](https://www.duoryn.com/) · [Get started](https://www.duoryn.com/get-started) · [Docs](https://www.duoryn.com/docs) · [Playground](https://www.duoryn.com/playground) · [Benchmarks](https://www.duoryn.com/benchmarks)
 
-Duoryn is a typed programming language for small services and command-line tools on Linux. It compiles in hundredths of a second to one small file without dependencies. There is no garbage collector, and there are no lifetimes in the source. A forgotten case, an ignored failure or a file access that a function does not declare is an error of the compiler.
+Duoryn is a general-purpose, memory-safe programming language. It compiles in hundredths of a second to one small and fast program without dependencies. There is no garbage collector, and there are no lifetimes in the source. A forgotten case, an ignored failure or a file access that a function does not declare is an error of the compiler.
 
 [Duoryn, C, C++, Rust and Zig](https://www.duoryn.com/compare) shows what happens to fifteen typical mistakes in each language, how the five work inside, and when another language is the better choice.
 
